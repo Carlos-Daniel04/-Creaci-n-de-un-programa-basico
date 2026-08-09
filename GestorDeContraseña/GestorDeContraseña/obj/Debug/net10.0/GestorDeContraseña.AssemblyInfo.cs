@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GestorDeContraseña")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ba43ae67da23274e03c4a61c88b8e2b90ef0d6e1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+07fddabaac8c68d9d9d6a8326b815d7a93adf97a")]
 [assembly: System.Reflection.AssemblyProductAttribute("GestorDeContraseña")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GestorDeContraseña")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

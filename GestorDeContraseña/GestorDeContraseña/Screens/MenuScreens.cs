@@ -102,6 +102,13 @@ namespace GestorDeContraseña.Screens
                     .PromptStyle("red")
                     .Secret());
 
+            AnsiConsole.MarkupLine("[yellow]Agregando credencial...[/]");
+
+            AnsiConsole.Status()
+               .Start("...", ctx =>
+               {
+                   Thread.Sleep(3000);
+               });
             await _servers.CreateCredencialAsync(siteName, username, password);
             AnsiConsole.MarkupLine("[bold green]¡Credencial guardada correctamente![/]");
         }
@@ -137,6 +144,14 @@ namespace GestorDeContraseña.Screens
                         .Secret());
             }
 
+            AnsiConsole.MarkupLine("[green]Actualizando credencial...[/]");
+
+            AnsiConsole.Status()
+               .Start("...", ctx =>
+               {
+                   Thread.Sleep(3000);
+               });
+
             await _servers.UpdateCredentialAsync(id, siteName, username, password);
             AnsiConsole.MarkupLine("[bold green]¡Credencial actualizada con éxito![/]");
         }
@@ -151,6 +166,12 @@ namespace GestorDeContraseña.Screens
             if (AnsiConsole.Confirm("[bold red]¿Estás seguro de que deseas eliminar esta credencial?[/]"))
             {
                 var result = await _servers.DeleteCredentialAsync(id);
+                AnsiConsole.MarkupLine("[bold green]Eliminando credencial...[/]");
+                AnsiConsole.Status()
+               .Start("...", ctx =>
+               {
+                   Thread.Sleep(3000);
+               });
                 if (result)
                     AnsiConsole.MarkupLine("[bold green]Credencial eliminada correctamente.[/]");
                 else
