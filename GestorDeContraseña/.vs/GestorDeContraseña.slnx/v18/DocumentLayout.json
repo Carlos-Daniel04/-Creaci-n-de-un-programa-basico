@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\Carlos\\OneDrive\\Desktop\\lenguaje de programacion 2\\-Creaci-n-de-un-programa-basico\\GestorDeContrase\u00F1a\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{18DB58D2-6AC9-9F38-E243-943903B96292}|GestorDeContrase\u00F1a\\GestorDeContrase\u00F1a.csproj|c:\\users\\carlos\\onedrive\\desktop\\lenguaje de programacion 2\\-creaci-n-de-un-programa-basico\\gestordecontrase\u00F1a\\gestordecontrase\u00F1a\\screens\\menuscreens.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{18DB58D2-6AC9-9F38-E243-943903B96292}|GestorDeContrase\u00F1a\\GestorDeContrase\u00F1a.csproj|solutionrelative:gestordecontrase\u00F1a\\screens\\menuscreens.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{18DB58D2-6AC9-9F38-E243-943903B96292}|GestorDeContrase\u00F1a\\GestorDeContrase\u00F1a.csproj|c:\\users\\carlos\\onedrive\\desktop\\lenguaje de programacion 2\\-creaci-n-de-un-programa-basico\\gestordecontrase\u00F1a\\gestordecontrase\u00F1a\\repository\\credencialrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18DB58D2-6AC9-9F38-E243-943903B96292}|GestorDeContrase\u00F1a\\GestorDeContrase\u00F1a.csproj|solutionrelative:gestordecontrase\u00F1a\\repository\\credencialrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{18DB58D2-6AC9-9F38-E243-943903B96292}|GestorDeContrase\u00F1a\\GestorDeContrase\u00F1a.csproj|c:\\users\\carlos\\onedrive\\desktop\\lenguaje de programacion 2\\-creaci-n-de-un-programa-basico\\gestordecontrase\u00F1a\\gestordecontrase\u00F1a\\servers\\passwordserves.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{18DB58D2-6AC9-9F38-E243-943903B96292}|GestorDeContrase\u00F1a\\GestorDeContrase\u00F1a.csproj|solutionrelative:gestordecontrase\u00F1a\\servers\\passwordserves.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{18DB58D2-6AC9-9F38-E243-943903B96292}|GestorDeContrase\u00F1a\\GestorDeContrase\u00F1a.csproj|c:\\users\\carlos\\onedrive\\desktop\\lenguaje de programacion 2\\-creaci-n-de-un-programa-basico\\gestordecontrase\u00F1a\\gestordecontrase\u00F1a\\repository\\credencialrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{18DB58D2-6AC9-9F38-E243-943903B96292}|GestorDeContrase\u00F1a\\GestorDeContrase\u00F1a.csproj|solutionrelative:gestordecontrase\u00F1a\\repository\\credencialrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{18DB58D2-6AC9-9F38-E243-943903B96292}|GestorDeContrase\u00F1a\\GestorDeContrase\u00F1a.csproj|c:\\users\\carlos\\onedrive\\desktop\\lenguaje de programacion 2\\-creaci-n-de-un-programa-basico\\gestordecontrase\u00F1a\\gestordecontrase\u00F1a\\screens\\menuscreens.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18DB58D2-6AC9-9F38-E243-943903B96292}|GestorDeContrase\u00F1a\\GestorDeContrase\u00F1a.csproj|solutionrelative:gestordecontrase\u00F1a\\screens\\menuscreens.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{18DB58D2-6AC9-9F38-E243-943903B96292}|GestorDeContrase\u00F1a\\GestorDeContrase\u00F1a.csproj|c:\\users\\carlos\\onedrive\\desktop\\lenguaje de programacion 2\\-creaci-n-de-un-programa-basico\\gestordecontrase\u00F1a\\gestordecontrase\u00F1a\\database\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -34,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -42,15 +42,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "CredencialRepository.cs",
               "DocumentMoniker": "C:\\Users\\Carlos\\OneDrive\\Desktop\\lenguaje de programacion 2\\-Creaci-n-de-un-programa-basico\\GestorDeContrase\u00F1a\\GestorDeContrase\u00F1a\\Repository\\CredencialRepository.cs",
               "RelativeDocumentMoniker": "GestorDeContrase\u00F1a\\Repository\\CredencialRepository.cs",
               "ToolTip": "C:\\Users\\Carlos\\OneDrive\\Desktop\\lenguaje de programacion 2\\-Creaci-n-de-un-programa-basico\\GestorDeContrase\u00F1a\\GestorDeContrase\u00F1a\\Repository\\CredencialRepository.cs",
               "RelativeToolTip": "GestorDeContrase\u00F1a\\Repository\\CredencialRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAuAAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBIAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-05T23:05:25.294Z"
+              "WhenOpened": "2026-08-05T23:05:25.294Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -62,7 +63,8 @@
               "RelativeToolTip": "GestorDeContrase\u00F1a\\Database\\AppDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-05T22:42:43.04Z"
+              "WhenOpened": "2026-08-05T22:42:43.04Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -74,7 +76,8 @@
               "RelativeToolTip": "GestorDeContrase\u00F1a\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-05T22:14:26.721Z"
+              "WhenOpened": "2026-08-05T22:14:26.721Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -84,19 +87,20 @@
               "RelativeDocumentMoniker": "GestorDeContrase\u00F1a\\Models\\Credencial.cs",
               "ToolTip": "C:\\Users\\Carlos\\OneDrive\\Desktop\\lenguaje de programacion 2\\-Creaci-n-de-un-programa-basico\\GestorDeContrase\u00F1a\\GestorDeContrase\u00F1a\\Models\\Credencial.cs",
               "RelativeToolTip": "GestorDeContrase\u00F1a\\Models\\Credencial.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-05T22:36:13.073Z"
+              "WhenOpened": "2026-08-05T22:36:13.073Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "MenuScreens.cs",
               "DocumentMoniker": "C:\\Users\\Carlos\\OneDrive\\Desktop\\lenguaje de programacion 2\\-Creaci-n-de-un-programa-basico\\GestorDeContrase\u00F1a\\GestorDeContrase\u00F1a\\Screens\\MenuScreens.cs",
               "RelativeDocumentMoniker": "GestorDeContrase\u00F1a\\Screens\\MenuScreens.cs",
               "ToolTip": "C:\\Users\\Carlos\\OneDrive\\Desktop\\lenguaje de programacion 2\\-Creaci-n-de-un-programa-basico\\GestorDeContrase\u00F1a\\GestorDeContrase\u00F1a\\Screens\\MenuScreens.cs",
               "RelativeToolTip": "GestorDeContrase\u00F1a\\Screens\\MenuScreens.cs",
-              "ViewState": "AgIAAJkAAAAAAAAAAAAQwKgAAABLAAAAAAAAAA==",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAAEgAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-05T23:47:40.253Z",
               "EditorCaption": ""
@@ -109,9 +113,10 @@
               "RelativeDocumentMoniker": "GestorDeContrase\u00F1a\\Servers\\PasswordServes.cs",
               "ToolTip": "C:\\Users\\Carlos\\OneDrive\\Desktop\\lenguaje de programacion 2\\-Creaci-n-de-un-programa-basico\\GestorDeContrase\u00F1a\\GestorDeContrase\u00F1a\\Servers\\PasswordServes.cs",
               "RelativeToolTip": "GestorDeContrase\u00F1a\\Servers\\PasswordServes.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAlAAAAAAAAAA==",
+              "ViewState": "AgIAACEAAAAAAAAAAAA7wA8AAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-05T23:36:57.322Z"
+              "WhenOpened": "2026-08-05T23:36:57.322Z",
+              "EditorCaption": ""
             }
           ]
         }

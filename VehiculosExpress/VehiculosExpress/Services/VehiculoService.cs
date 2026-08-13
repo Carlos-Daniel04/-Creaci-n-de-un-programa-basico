@@ -28,9 +28,9 @@ namespace VehiculosExpress.Services
 
         }
 
-        public void ActualizarVehiculo(Vehiculos vehiculo)
+        public void ActualizarVehiculo(int id, string marca, string modelo, string color, int anio)
         {
-            _vehiculosRepository.ActualizarVehiculo(vehiculo);
+            _vehiculosRepository.ActualizarVehiculo(id, marca, modelo, color, anio);
         }
 
         public void EliminarVehiculo(int id)

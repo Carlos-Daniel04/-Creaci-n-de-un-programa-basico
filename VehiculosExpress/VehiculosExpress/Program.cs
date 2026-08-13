@@ -7,12 +7,15 @@ class Program
 {
     static void Main(string[] args)
     {
-        string connection = "Data Source=vehiculos.db;Version=3;";
+        string dbPath = Path.Combine(AppContext.BaseDirectory, "vehiculos.db");
+        Console.WriteLine($"Base de datos en: {dbPath}");
 
-        var inicializador = new DatabaseInicializar(connection);
-        inicializador.Inicializar();
-        var conexion = new DatabaseConexion(connection);
-        var vehiculosRepository = new VehiculosRepository(conexion);
+        using var context = new AppDbContext(dbPath);
+
+        // Crea la base de datos y la tabla si no existe
+        context.Database.EnsureCreated();
+
+        var vehiculosRepository = new VehiculosRepository(context);
         var servicios = new VehiculoService(vehiculosRepository);
         var menu = new MenuPrincipal(servicios);
 

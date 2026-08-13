@@ -20,15 +20,15 @@ namespace VehiculosExpress.Screens
         public void MostrarMenu()
         {
 
-            AnsiConsole.Write(new FigletText("Carlos").Centered().Color(Color.White));
-            AnsiConsole.WriteLine();
-            AnsiConsole.Write(new FigletText("Renta Car").Centered().Color(Color.Blue));
+            
 
             bool salir = false;
             while (!salir)
 
             {
-                
+               
+                AnsiConsole.Write(new FigletText("Renta Car").Centered().Color(Color.Blue));
+
                 var opcion = AnsiConsole.Prompt(
                 new SelectionPrompt<string>()
                     .Title("[orange1]Seleccione una opción:[/]")
@@ -62,14 +62,16 @@ namespace VehiculosExpress.Screens
                         salir = true;
                         break;
                 }
-                
-                
+
+                AnsiConsole.WriteLine();
+                AnsiConsole.MarkupLine("[grey]Presiona cualquier tecla para continuar...[/]");
                 Console.ReadKey();
             }
 
         }
         private void RegistrarVehiculoScreen()
         {
+            VerVehiculosScreen();
             AnsiConsole.MarkupLine("[bold yellow]Registrar Vehículo[/]");
             AnsiConsole.MarkupLine("[green]Ingrese los datos del vehículo:[/]\n");
             var marca = AnsiConsole.Ask<string>("[green]Marca:[/]");
@@ -125,15 +127,21 @@ namespace VehiculosExpress.Screens
         }
         public void ActualizarVehiculoScreen()
         {
-        int id = AnsiConsole.Ask<int>("Ingrese el [yellow]ID del vehículo a actualizar:[/]");
-            var vehiculo = new Vehiculos
+            AnsiConsole.Clear();
+            VerVehiculosScreen();
+
+            int id = AnsiConsole.Ask<int>("Ingrese el [yellow]ID del vehículo a actualizar:[/]");
+            var existing = _vehiculoService.ObtenerVehiculos().Find(v => v.Id == id);
+            if (existing == null)
             {
-                Id = id,
-                Marca = AnsiConsole.Ask<string>("[green]Nueva marca:[/]"),
-                Modelo = AnsiConsole.Ask<string>("[green]Nuevo modelo:[/]"),
-                Color = AnsiConsole.Ask<string>("[green]Nuevo color:[/]"),
-                Anio = AnsiConsole.Ask<int>("[green]Nuevo año:[/]")
-            };
+                AnsiConsole.MarkupLine("[red]No se encontró ninguna credencial con ese ID.[/]");
+                return;
+            }
+            var Marca = AnsiConsole.Ask<string>($"[yellow]Marca actual: [/][green]{existing.Marca}[/]\nIngrese la nueva marca:[/]");
+            var Modelo = AnsiConsole.Ask<string>($"[yellow]Modelo actual: [/][green]{existing.Modelo}[/]\nIngrese el nuevo modelo:[/]");
+            var Color = AnsiConsole.Ask<string>($"[yellow]Color actual: [/][green]{existing.Color}[/]\nIngrese el nuevo color:[/]");
+            var Anio = AnsiConsole.Ask<int>($"[yellow]Año actual: [/][green]{existing.Anio}[/]\nIngrese el nuevo año:[/]");
+            
             AnsiConsole.MarkupLine("[green]Actualizando vehiculo...[/]");
 
             AnsiConsole.Status()
@@ -142,13 +150,16 @@ namespace VehiculosExpress.Screens
                    Thread.Sleep(3000);
                });
 
-            _vehiculoService.ActualizarVehiculo(vehiculo);
+            _vehiculoService.ActualizarVehiculo(id, Marca, Modelo, Color, Anio);
             AnsiConsole.MarkupLine("[green]Vehiculo actualizado exitosamente.[/]");
         }
 
 
         public void EliminarVehiculoScreen()
         {
+            AnsiConsole.Clear();
+            VerVehiculosScreen();
+
             int id = AnsiConsole.Ask<int>("Ingrese el [yellow]ID del vehículo a eliminar:[/]");
             if (AnsiConsole.Confirm($"[yellow]¿Está seguro de que desea eliminar el vehículo con ID [/][red]{id}?[/]\n"))
             {
